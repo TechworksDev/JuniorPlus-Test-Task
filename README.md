@@ -50,3 +50,23 @@
 3. По завершении работы:  
    - Создайте **Pull Request** в этот репозиторий.  
    - В описание PR приложите скриншот модели БД.  
+
+---
+
+## Запуск проекта
+
+1. Скопировать **.env.example** и создать свой **.env** 
+2. Поднять весь докер файл через команду **docker compose up -d**
+3. Ссылки на данные: 
+   - Фронт - http://localhost:8081
+   - Back - http://localhost:5001/api/v1/notes
+   - Swagger - http://localhost:5001/api-docs
+
+## API 
+| Метод | Путь | Описание |
+|---|---|---|
+| GET | `/api/v1/notes` | список заметок |
+| GET | `/api/v1/notes/:id` | одна заметка |
+| POST | `/api/v1/notes` | создать |
+| PATCH | `/api/v1/notes/:id` | частично обновить |
+| DELETE | `/api/v1/notes/:id` | удалить |
